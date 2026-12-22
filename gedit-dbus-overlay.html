@@ -71,7 +71,7 @@ fajlove svakuda, tako da sam dalje tražio.</p>
 <p>Drugo, prihvatljivije rješenje
 sam našao u <a href="https://www.reddit.com/r/gnome/comments/37bp1r/how_do_i_disable_316s_overlay_scrollbars/">ovoj</a>
 dretvi na Redditu. Dodavanje</p>
-<div class="highlight"><pre><span></span><code>gdbus call --session --dest org.freedesktop.DBus --object-path /org/freedesktop/DBus --method org.freedesktop.DBus.UpdateActivationEnvironment &#39;{&quot;GTK_OVERLAY_SCROLLING&quot;: &quot;0&quot;}&#39;
+<div class="highlight"><pre><span></span><code>gdbus call --session --dest org.freedesktop.DBus --object-path /org/freedesktop/DBus --method org.freedesktop.DBus.UpdateActivationEnvironment '{"GTK_OVERLAY_SCROLLING": "0"}'
 </code></pre></div>
 
 <p>u Openboxov environment fajl je radilo, trake su bile vidljive uvijek.

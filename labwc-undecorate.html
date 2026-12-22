@@ -67,19 +67,19 @@ konfiguracionog fajla. Naravno, to je neidealno rješenje, jer svaki
 put moram dodavati nove programe u iznimke i voditi brigu o listi.</p>
 <p>Evo kako je izgledalo otprilike. Prvi primjer je za uklonjanje dekoracije
 pri pritisku na <em>maximize</em> dugme.</p>
-<div class="highlight"><pre><span></span><code>&lt;context name=&quot;Maximize&quot;&gt;
-  &lt;mousebind button=&quot;Left&quot; action=&quot;Click&quot;&gt;
-    &lt;action name=&quot;ToggleMaximize&quot; /&gt;
-    &lt;action name=&quot;SetDecorations&quot; decorations=&quot;none&quot; forceSSD=&quot;no&quot; /&gt;
+<div class="highlight"><pre><span></span><code>&lt;context name="Maximize"&gt;
+  &lt;mousebind button="Left" action="Click"&gt;
+    &lt;action name="ToggleMaximize" /&gt;
+    &lt;action name="SetDecorations" decorations="none" forceSSD="no" /&gt;
   &lt;/mousebind&gt;
 ...
 &lt;/context&gt;
 </code></pre></div>
 
 <p>Drugi primjer pri korištenju kombinacije tipki na tastaturi.</p>
-<div class="highlight"><pre><span></span><code>&lt;keybind key=&quot;W-Page_Up&quot;&gt;
-  &lt;action name=&quot;Maximize&quot;/&gt;
-  &lt;action name=&quot;SetDecorations&quot; decorations=&quot;none&quot; forceSSD=&quot;no&quot; /&gt;
+<div class="highlight"><pre><span></span><code>&lt;keybind key="W-Page_Up"&gt;
+  &lt;action name="Maximize"/&gt;
+  &lt;action name="SetDecorations" decorations="none" forceSSD="no" /&gt;
 &lt;/keybind&gt;
 </code></pre></div>
 
@@ -106,7 +106,7 @@ index 0ff42c85..43a4d4f0 100644
 +
     /* Pointer to an output owned struct region, may be NULL */
     struct region *tiled_region;
-    /* Set to region-&gt;name when tiled_region is free&#39;d by a destroying output */
+    /* Set to region-&gt;name when tiled_region is free'd by a destroying output */
 diff --git a/src/view.c b/src/view.c
 index e17a883c..1e86e3e3 100644
 --- a/src/view.c

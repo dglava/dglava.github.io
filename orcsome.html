@@ -79,7 +79,7 @@ wm = get_wm()
 
 @wm.on_manage
 def on_manage():
-    @wm.on_property_change(wm.event_window, &#39;_NET_WM_STATE&#39;)
+    @wm.on_property_change(wm.event_window, '_NET_WM_STATE')
     def property_was_set():
         w = wm.event_window
         if w.maximized_vert and w.maximized_horz:

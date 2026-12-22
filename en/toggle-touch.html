@@ -60,15 +60,15 @@ A lookbehind regex replaces the two "cut" calls.</p>
 <div class="highlight"><pre><span></span><code>#!/usr/bin/bash
 
 # worse way
-# id=$(xinput | grep -i touchpad | cut -f 2 | cut -d &quot;=&quot; -f 2)
-id=$(xinput | grep -i touchpad | grep -oP &quot;(?&lt;=id=)\d*&quot;)
+# id=$(xinput | grep -i touchpad | cut -f 2 | cut -d "=" -f 2)
+id=$(xinput | grep -i touchpad | grep -oP "(?&lt;=id=)\d*")
 
-if xinput list-props &quot;$id&quot; | grep -q &quot;Device Enabled.*1$&quot;; then
-  xinput disable &quot;$id&quot;
-  notify-send &quot;Touchpad turned OFF&quot; --icon=input-touchpad
+if xinput list-props "$id" | grep -q "Device Enabled.*1$"; then
+  xinput disable "$id"
+  notify-send "Touchpad turned OFF" --icon=input-touchpad
 else
-  xinput enable &quot;$id&quot;
-  notify-send &quot;Touchpad turned ON&quot; --icon=input-touchpad
+  xinput enable "$id"
+  notify-send "Touchpad turned ON" --icon=input-touchpad
 fi
 </code></pre></div>
 

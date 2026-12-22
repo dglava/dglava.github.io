@@ -78,11 +78,11 @@ but I haven't had enough time to test it for potential side-effects.</p>
 -                                        xfce_notify_window_fade_timeout,
 -                                        window);
 -    } else {
--        /* it might be 800ms early, but that&#39;s ok */
+-        /* it might be 800ms early, but that's ok */
 -        g_signal_emit(G_OBJECT(window), signals[SIG_CLOSED], 0,
 -                      XFCE_NOTIFY_CLOSE_REASON_EXPIRED);
 -    }
-+    /* it might be 800ms early, but that&#39;s ok */
++    /* it might be 800ms early, but that's ok */
 +    g_signal_emit(G_OBJECT(window), signals[SIG_CLOSED], 0,
 +                    XFCE_NOTIFY_CLOSE_REASON_EXPIRED);
 

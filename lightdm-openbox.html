@@ -68,7 +68,7 @@ pozadine, pa se tek nakon toga postavi pozadinska slika. Da bi se izbjeglo,
 potrebno je spriječiti Openbox da postavi boju <em>X root</em> prozora nakon starta.
 Sve što treba uraditi je izbaciti ili komentarisati dio openbox-autostart fajla:</p>
 <div class="highlight"><pre><span></span><code># Set a background color
-#BG=&quot;&quot;
+#BG=""
 #if which hsetroot &gt;/dev/null 2&gt;/dev/null; then
 #  BG=hsetroot
 #elif which esetroot &gt;/dev/null 2&gt;/dev/null; then
@@ -76,7 +76,7 @@ Sve što treba uraditi je izbaciti ili komentarisati dio openbox-autostart fajla
 #elif which xsetroot &gt;/dev/null 2&gt;/dev/null; then
 #  BG=xsetroot
 #fi
-#test -z $BG || $BG -solid &quot;#303030&quot;
+#test -z $BG || $BG -solid "#303030"
 </code></pre></div>
 
 <p>Na Archu se taj fajl nalazi u <code>/usr/lib/openbox/openbox-autostart</code>. Kod

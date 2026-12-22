@@ -66,17 +66,17 @@ sa pitanjima (<a href="https://dglava.github.io/files/med.txt">med.txt</a> i
 
 def otvori_pitanja(ime):
     pitanja = []
-    fajl = open(ime, &quot;r&quot;)
+    fajl = open(ime, "r")
     for l in fajl:
-        if not l.startswith(&quot;#&quot;):
+        if not l.startswith("#"):
             pitanja.append(l.strip())
     fajl.close()
     return pitanja
 
 def snimi_pitanja(ime, pitanja):
-    fajl = open(ime, &quot;w&quot;)
+    fajl = open(ime, "w")
     for p in pitanja:
-        fajl.write(&quot;{}\n&quot;.format(p))
+        fajl.write("{}\n".format(p))
     fajl.close()
 
 def pitaj(prva, druga):
@@ -86,26 +86,26 @@ def pitaj(prva, druga):
         med3 = prva.pop(prva.index(random.choice(prva)))
         prav = druga.pop(druga.index(random.choice(druga)))
 
-        print(med1, end=&quot;&quot;)
+        print(med1, end="")
         input()
-        print(med2, end=&quot;&quot;)
+        print(med2, end="")
         input()
-        print(med3, end=&quot;&quot;)
+        print(med3, end="")
         input()
-        print(prav, end=&quot;&quot;)
+        print(prav, end="")
         input()
-        print(&quot;------&quot;)
+        print("------")
 
-medicinska = otvori_pitanja(&quot;med.txt&quot;)
-pravna = otvori_pitanja(&quot;prav.txt&quot;)
+medicinska = otvori_pitanja("med.txt")
+pravna = otvori_pitanja("prav.txt")
 try:
     pitaj(medicinska, pravna)
 except KeyboardInterrupt:
-    snimi_pitanja(&quot;med.txt&quot;, medicinska)
-    snimi_pitanja(&quot;prav.txt&quot;, pravna)
+    snimi_pitanja("med.txt", medicinska)
+    snimi_pitanja("prav.txt", pravna)
 else:
-    snimi_pitanja(&quot;med.txt&quot;, medicinska)
-    snimi_pitanja(&quot;prav.txt&quot;, pravna)
+    snimi_pitanja("med.txt", medicinska)
+    snimi_pitanja("prav.txt", pravna)
 </code></pre></div>
     </div><!-- /.entry-content -->
     <div class="comments">
